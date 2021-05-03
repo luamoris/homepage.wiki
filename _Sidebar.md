@@ -1,6 +1,5 @@
 ---
 ---
----
 
 <p align="center">
 	<a href="https://github.com/luamoris">
@@ -12,12 +11,12 @@
 	<a href="https://iosif.fun/">iosif.fun</a>
 </p>
 
-<a href="https://www.linkedin.com/in/iosif-isachko-2631061a7/"><img src="https://cutt.ly/1vrmZ8B" alt="Linkedin"/></a>
+<p align="center"><a href="https://www.linkedin.com/in/iosif-isachko-2631061a7/"><img src="https://cutt.ly/1vrmZ8B" alt="Linkedin"/></a></p>
 
-<a href="https://t.me/I0S1F"><img src="https://cutt.ly/JvrQi0H" alt="Telegram"/></a>
+<p align="center"><a href="https://t.me/I0S1F"><img src="https://cutt.ly/JvrQi0H" alt="Telegram"/></a></p>
 
-<a href="https://www.behance.net/yaiosifua2980"><img src="https://cutt.ly/8vrQsZh" alt="Behance"/></a>
+<p align="center"><a href="https://www.behance.net/yaiosifua2980"><img src="https://cutt.ly/8vrQsZh" alt="Behance"/></a></p>
 
-<a href="https://gitlab.com/luamoris"><img src="https://cutt.ly/XvrQgeN" alt="Behance"/></a>
+<p align="center"><a href="https://gitlab.com/luamoris"><img src="https://cutt.ly/XvrQgeN" alt="Behance"/></a></p>
 
-<a href="https://codepen.io/luamoris/pens/public"><img src="https://cutt.ly/zvrQh5y" alt="Codepen"/></a>
+<p align="center"><a href="https://codepen.io/luamoris/pens/public"><img src="https://cutt.ly/zvrQh5y" alt="Codepen"/></a></p>
